@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<title> Excellent Restaurant Login </title>
+
+ <link rel="icon" type="image/x-icon" href="logo9.png">
+
+<link rel="stylesheet" href="2style.css">
+
+
+</head>
+
+<body>
+
+<div class="container">
+ <header>
+    <div class="brand-name">Excellent Restaurant</div>
+	
+    <div class="logo"><img src="Logo9.PNG" alt="Logo" class="logo" >
+</div>
+    <div class="nav-buttons">
+     <button onclick="window.location.href='ERRS.html'">Home</button>
+      <button onclick="window.location.href='login.html'">Login</button>
+    </div>
+  </header>
+
+<div class="login-container">
+    <h1>Login / Sign up</h1>
+
+
+<form id="loginForm"> 
+
+  <div class="input-group">
+<label for="username">Username :</label><br>
+<input type="text" id="username" name="username"><br>
+</di>
+
+  <div class="input-group">
+<label for="password">password :</label><br>
+<input type="password"  id="password" name="password"><br><br>
+</di>
+
+
+ <input type="submit" class="btn btn-login" id="submit" value="Login">
+<input type="reset" class="btn btn-clear" value="Clear">
+
+</form>
+
+ <div class="form-links">
+      <a href="#">Forget Password</a> | <a href="ERRS.html">Return to home page</a>
+    </div>
+  </div>
+
+<dialog id="login">
+  <p>login successfully</p>
+  <button id="okBtn">ok</button>
+</dialog>
+ 
+ <script>
+const dialog = document.getElementById("login");
+ const form = document.getElementById("loginForm");
+
+document.getElementById("submit").addEventListener("click", (event) => {
+  event.preventDefault();
+  dialog.showModal();
+});
+
+document.getElementById("okBtn").addEventListener("click", () => {
+  dialog.close();
+});
+</script>
+
+
+
+
+</div>
+
+</body>
+
+
+
+
+</html>

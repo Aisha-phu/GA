@@ -1,0 +1,142 @@
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+font-family: Arial, sans-serif;
+}
+
+body {
+background-color:#000066; 
+padding: 20px;
+}
+
+.container {
+max-width: 1400px;
+margin: 0 auto;
+background-color:  #e2ecf9;
+padding: 20px;
+border-radius: 15px;
+}
+
+.top-header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #AEC5F3;
+border-radius: 30px;
+padding: 0px 30px;
+margin-bottom: 20px;
+}
+
+.brand-name {
+font-size: 27px;
+font-weight: bold;
+color: #000080;
+}
+
+.logo {
+height: 130px;
+object-fit: contain;
+}
+
+.nav-buttons button {
+background-color: #000066;
+color: white;
+border: none;
+padding: 10px 25px;
+border-radius: 20px;
+font-weight: bold;
+cursor: pointer;
+margin-left: 10px;
+transition: 0.3s;
+font-size: 14px;
+}
+
+.btn:hover {
+opacity: 0.9;}
+
+.nav-buttons button:hover {
+background-color: #768CD4;
+}
+
+.main-content {
+display: flex;
+gap: 20px;
+}
+
+.left-column {
+flex: 2.2; 
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+.menu-wrapper {
+padding: 10px;
+border-radius: 20px;
+background-color: #AEC5F3 ;
+}
+
+.menu-title {
+background-color: white;
+color: #000080;
+padding: 12px 30px;
+border-radius: 20px;
+text-align: center;
+width: 65%;
+margin: 0 auto 20px auto;
+}
+
+.menu-grid {
+display: grid;
+grid-template-columns: repeat(2, 1fr); 
+gap: 60px;
+background-color: #AEC5F3;
+padding: 25px;
+border-radius: 20px;
+}
+
+.dish-item {
+display: flex;
+align-items: center;
+gap: 45px;
+}
+
+.dish-img {
+width: 100px;
+height: 85px;
+object-fit: cover;
+border: 1px solid #000080;
+border-radius: 8px;
+}
+
+.dish-info h3 {
+font-size: 16px;
+color: #000080;
+margin-bottom: 5px;
+}
+
+.dish-info p {
+font-size: 14px;
+font-weight: bold;
+color: #333;
+}
+
+
+.contact-box {
+color:  #000080;
+padding: 15px 25px;
+border-radius: 20px;
+background-color: #AEC5F3;
+line-height: 1.6;
+}
+
+
+.special-img {
+width: 400px;
+height: 530px;
+border-radius: 8px;
+justify-content: center;
+align-items: center;
+}
+

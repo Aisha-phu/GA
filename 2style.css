@@ -1,0 +1,184 @@
+*{box-sizing: border-box;
+margin: 0;
+padding: 2px;
+font-family: Arial, sans-serif;
+  }
+
+body {background-color: #000066;
+padding: 20px;
+
+}
+
+.container {
+max-width: 1000px;
+margin: 0 auto;
+background-color:  #e2ecf9;
+padding: 20px;
+border-radius: 15px;
+}
+
+header {
+background-color: #AEC5F3;
+border-radius: 50px;
+padding: 0px 30px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+max-width: 900px;
+margin: 0 auto 30px auto;
+  }
+
+.brand-name {
+font-size: 27px;
+color: #000066;
+font-weight: bold;
+  }
+
+.logo {
+height: 130px;
+object-fit: contain;
+  }
+
+.nav-buttons a {
+text-decoration: none;
+background-color: #000066;
+color: white;
+padding: 10px 25px;
+border-radius: 20px;
+margin-left: 10px;
+font-weight: bold;
+cursor: pointer;
+font-size: 14px;
+  }
+
+.login-container {
+background-color:#426899;
+width: 420px;
+margin: 0 auto 40px auto;
+padding: 40px 50px;
+text-align: center;
+border-radius: 15px;
+
+  }
+
+.login-container h1 {
+font-size: 32px;
+color: #AEC5F3;
+margin-bottom: 30px;
+font-weight: normal;
+  }
+
+.input-group {
+text-align: left;
+margin-bottom: 20px;
+color: #AEC5F3;
+  }
+
+.input-group label {
+display: block;
+font-size: 14px;
+color: #AEC5F3;
+margin-bottom: -10px;
+margin-top: 5px;
+  }
+
+.input-group input {
+width: 100%;
+padding: 10px;
+font-size: 16px;
+background-color: white;
+  }
+
+.btn {
+width: 100%;
+padding: 12px;
+border: none;
+border-radius: 25px;
+font-size: 16px;
+color: #000066;
+cursor: pointer;
+margin-top: 10px;
+  }
+
+.btn-login {
+background-color: #AEC5F3;
+  }
+
+.btn-clear {
+background-color: #AEC5F3;
+margin-top: 15px;
+  }
+.btn:hover {
+opacity: 0.9;
+  }
+
+.form-links {
+margin-top: 25px;
+font-size: 13px;
+color: #AEC5F3;
+  }
+
+.form-links a {
+color: #AEC5F3;
+text-decoration: none;
+  }
+
+ 
+#loginDialog {
+margin: auto;
+width: 350px;
+padding: 25px;
+font-size: 20px;
+text-align: center;
+border-radius: 15px;
+border: 2px solid #000066;
+  }
+
+#okBtn {
+margin-top: 15px;
+padding: 8px 30px;
+font-size: 16px;
+background-color: #000066;
+color: white;
+border: none;
+border-radius: 20px;
+cursor: pointer;
+  }
+
+
+
+button {
+background-color: #000066;
+color: white;             
+border: none;              
+padding: 10px 24px;        
+font-size: 16px;          
+font-weight: bold;         
+border-radius: 25px;     
+cursor: pointer;           
+margin: 5px;              
+transition: 0.3s;         
+}
+
+button:hover {
+background-color: #768CD4; 
+transform: scale(1.05);}
+
+
+
+h1 {color:#000066;}
+
+#login {
+ margin: auto;     
+width: 350px;       
+padding: 25px;     
+font-size: 20px;   
+text-align: center; 
+border-radius: 10px
+	}
+	
+#okBtn {
+padding: 8px 25px;
+font-size: 16px;
+cursor: pointer;
+  }
